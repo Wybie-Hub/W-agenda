@@ -1,0 +1,38 @@
+W 2.1 — ACTUALIZACIÓN PWA
+
+Esta actualización reemplaza los archivos de W 2.0. No subas tus notas, exportaciones JSON ni información personal al repositorio.
+
+QUÉ CAMBIÓ
+- Interfaz táctil más amplia: tarjetas redondeadas, controles grandes, mejor espaciado y navegación más clara, inspirada en la organización visual de Samsung Health sin copiar su marca.
+- Calendario mensual con selección de fecha, indicadores de tareas/notas y vista previa de lo guardado. Las notas siguen asociadas a cada fecha y se guardan localmente.
+- Asistente flotante W: burbuja de chat, accesos rápidos y posibilidad de arrastrarla por la pantalla. Al acercarla a un borde se repliega a una pequeña pestaña; tocá esa pestaña para recuperarla.
+- Chat local con comando rápido para guardar notas: por ejemplo, “Anotá para mañana: practicar guitarra” o “Guardá para hoy: llamar a…”.
+- Perfiles Alfred, SAM y TARS con ajustes distintos de velocidad y altura tonal, además de selección de voces españolas disponibles en Android.
+- Ambiente electrónico original generado por el navegador, opcional y con volumen ajustable. Si se activa, intenta comenzar al terminar el saludo. No reproduce música ni sonidos originales de PS3/PS4.
+- Caché offline actualizado.
+
+IMPORTANTE SOBRE LAS VOCES
+La PWA usa la síntesis de voz que Android/Chrome tenga instalada. Los perfiles cambian la prosodia (ritmo y altura) y el selector permite elegir otra voz española si existe en el teléfono. Una página web no puede fabricar un timbre nuevo de calidad profesional sin un motor de voz adicional; por eso no se promete que Alfred, SAM y TARS tengan tres voces completamente distintas si el dispositivo solo ofrece una.
+
+IMPORTANTE SOBRE LA IA
+El asistente sigue siendo local y privado: consulta los datos guardados en este navegador y entiende más acciones sencillas, pero no es un modelo generativo del nivel de ChatGPT. Para una IA generativa amplia haría falta conectar un servicio externo con una clave protegida en un backend; no pongas claves API en un repositorio público.
+
+PUBLICAR EN GITHUB PAGES DESDE EL CELULAR
+1. Descargá y descomprimí W_PWA_2.1.zip.
+2. Abrí el repositorio en GitHub y entrá en la carpeta principal (raíz).
+3. Subí/reemplazá estos archivos en la raíz: index.html, manifest.webmanifest, sw.js, icon.svg, icon-192.png e icon-512.png.
+4. Confirmá el commit en la rama main.
+5. Esperá a que GitHub Pages termine la implementación. Abrí la URL habitual de tu sitio.
+6. En Chrome, recargá la página. Si sigue apareciendo la versión anterior, cerrá W, volvé a abrirla y recargá; el service worker nuevo cambia la caché a w-pwa-2-1-v1.
+7. Los datos de agenda guardados en localStorage deberían conservarse si mantenés el mismo dominio y la misma ruta del sitio. De todos modos, exportá una copia desde Ajustes antes de actualizar.
+
+CONTENIDO DEL ZIP
+- index.html
+- manifest.webmanifest
+- sw.js
+- icon.svg
+- icon-192.png
+- icon-512.png
+- este archivo
+
+La PWA requiere HTTPS para instalarse y usar el service worker. La agenda local funciona sin conexión una vez cargada; el clima necesita internet.

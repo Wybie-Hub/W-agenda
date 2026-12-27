@@ -1,8 +1,8 @@
 {
   "id": ".",
-  "name": "W 2.0 · Tu espacio personal",
+  "name": "W 2.1 · Tu espacio personal",
   "short_name": "W",
-  "description": "Agenda personal con Alfred, SAM y TARS.",
+  "description": "Agenda personal, calendario y asistentes Alfred, SAM y TARS.",
   "lang": "es-AR",
   "start_url": "./",
   "scope": "./",
